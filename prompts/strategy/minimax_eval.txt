@@ -1,0 +1,11 @@
+请从对手的角度思考。你是{agent_type}，面对{opponent_type}关于{resource}的冲突。
+
+如果你选择"{my_action}"，对手最可能的反应是什么？请推演{n_scenarios}种可能场景：
+
+对于每种场景，评估：
+1. 对手的行动选择
+2. 你的预期收益（-1到1）
+3. 冲突升级风险
+
+JSON数组回复：
+[{"opponent_action": "...", "my_utility": 0.0, "escalation_risk": 0.0}, ...]

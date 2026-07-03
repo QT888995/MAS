@@ -1,0 +1,15 @@
+根据你当前的情绪状态评估以下行动的兼容性：
+
+当前情绪：
+- 满意度: {satisfaction}
+- 挫败感: {frustration}
+- 愤怒: {anger}
+- 信任: {trust}
+
+候选行动: {action}
+
+请评估该行动与你当前情绪的兼容度（0-1），并简要解释。
+如果你很愤怒，你可能更倾向于escalate而不是concede。
+如果你信任度高，你可能更愿意negotiate。
+
+JSON: {"compatibility": 0.0-1.0, "explanation": "..."}

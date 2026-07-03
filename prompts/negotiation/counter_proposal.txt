@@ -1,0 +1,20 @@
+协商第{round}轮。对方提出了以下方案：
+
+对方方案：分配要求={opponent_allocation}，条件={opponent_conditions}
+对方理由：{opponent_justification}
+
+你之前的方案：分配要求={my_prev_allocation}
+你的当前情绪：{emotional_state}
+
+请决定是否接受对方方案，或提出修改方案。考虑：
+- 对方的理由是否合理？
+- 你是否愿意做出让步？
+- 你的底线是什么？
+
+JSON回复：
+{
+  "accept": true/false,
+  "counter_allocation": 0.0-1.0,
+  "counter_conditions": [...],
+  "justification": "..."
+}

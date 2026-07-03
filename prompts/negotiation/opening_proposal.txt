@@ -1,0 +1,18 @@
+协商开始。你是{agent_type}，关于{resource_name}的使用存在争议。
+
+冲突背景：{conflict_description}
+对方身份：{opponent_type}
+你的核心诉求：{core_demand}
+你的底线：{reservation_utility}
+
+请提出你的初始方案，包括：
+1. 资源分配要求（0-1之间的数值）
+2. 附加条件
+3. 理由说明（结合你的空间位置和情感状态）
+
+JSON格式回复：
+{
+  "allocation_request": 0.0-1.0,
+  "conditions": ["条件1", "条件2"],
+  "justification": "理由..."
+}
