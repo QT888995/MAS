@@ -1,0 +1,15 @@
+{
+  "scenario": "B",
+  "bas": 0.851,
+  "morans_I": 0.494,
+  "morans_p": 0.001,
+  "final_ci": 0.326,
+  "final_neg": 0.043,
+  "cooperation_rate_final": 0.39,
+  "negotiation_agreement_rate": 0.66,
+  "emotional_convergence": {
+    "frustration_reduction_pct": 34.5,
+    "anger_reduction_pct": 24.9,
+    "trust_increase_pct": 42.7
+  }
+}

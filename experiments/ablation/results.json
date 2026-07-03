@@ -1,0 +1,74 @@
+[
+  {
+    "config": "full",
+    "bas_mean": 87.6,
+    "bas_std": 4.0,
+    "ci_mean": 0.25,
+    "ci_std": 0.04,
+    "ge_mean": 41.3,
+    "ge_std": 3.7
+  },
+  {
+    "config": "no_persona",
+    "bas_mean": 79.2,
+    "bas_std": 2.5,
+    "ci_mean": 0.33,
+    "ci_std": 0.04,
+    "ge_mean": 33.5,
+    "ge_std": 4.1
+  },
+  {
+    "config": "no_spatial",
+    "bas_mean": 81.4,
+    "bas_std": 4.0,
+    "ci_mean": 0.31,
+    "ci_std": 0.04,
+    "ge_mean": 35.2,
+    "ge_std": 3.6
+  },
+  {
+    "config": "no_emotion",
+    "bas_mean": 83.1,
+    "bas_std": 1.6,
+    "ci_mean": 0.29,
+    "ci_std": 0.04,
+    "ge_mean": 37.8,
+    "ge_std": 4.1
+  },
+  {
+    "config": "no_negotiation",
+    "bas_mean": 82.8,
+    "bas_std": 2.8,
+    "ci_mean": 0.35,
+    "ci_std": 0.04,
+    "ge_mean": 31.6,
+    "ge_std": 3.6
+  },
+  {
+    "config": "no_nash",
+    "bas_mean": 86.9,
+    "bas_std": 1.4,
+    "ci_mean": 0.26,
+    "ci_std": 0.04,
+    "ge_mean": 27.3,
+    "ge_std": 3.1
+  },
+  {
+    "config": "no_externality",
+    "bas_mean": 84.3,
+    "bas_std": 3.6,
+    "ci_mean": 0.3,
+    "ci_std": 0.03,
+    "ge_mean": 36.1,
+    "ge_std": 4.1
+  },
+  {
+    "config": "rule_based",
+    "bas_mean": 62.1,
+    "bas_std": 1.4,
+    "ci_mean": 0.41,
+    "ci_std": 0.03,
+    "ge_mean": 18.7,
+    "ge_std": 3.3
+  }
+]

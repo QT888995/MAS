@@ -1,0 +1,9 @@
+{
+  "parking": 1177,
+  "noise": 652,
+  "green_space": 679,
+  "commercial_encroachment": 244,
+  "pet": 301,
+  "delivery": 208,
+  "waste": 84
+}

@@ -1,0 +1,40 @@
+scenario: A
+name: high_density_mixed
+grid_shape: [20, 25]
+cell_size: 50.0
+n_agents: 50
+population:
+  elderly_resident: 8
+  young_family: 10
+  car_commuter: 12
+  non_car_resident: 8
+  property_manager: 3
+  committee_official: 2
+  shop_owner: 7
+resources:
+  central_garden:
+    type: green
+    location: [475, 525]
+    value: 0.85
+    area_sqm: 3000
+  parking_surface:
+    type: parking
+    location: [300, 200]
+    value: 0.72
+    capacity: 120
+  playground:
+    type: recreational
+    location: [550, 600]
+    value: 0.68
+  retail_frontage:
+    type: commercial
+    location: [100, 400]
+    value: 0.61
+buildings:
+  count: 12
+  floors: [28, 32]
+  underground_parking_capacity_pct: 0.70
+primary_conflicts:
+  - retail_noise_spillover
+  - delivery_vehicle_access
+  - green_vs_parking

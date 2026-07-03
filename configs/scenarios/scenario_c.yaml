@@ -1,0 +1,31 @@
+scenario: C
+name: periurban_resettlement
+grid_shape: [16, 20]
+cell_size: 50.0
+n_agents: 50
+population:
+  elderly_resident: 10
+  young_family: 8
+  car_commuter: 6
+  non_car_resident: 14
+  property_manager: 3
+  committee_official: 3
+  shop_owner: 6
+resources:
+  market_square:
+    type: commercial
+    location: [350, 300]
+    value: 0.78
+  drying_yard:
+    type: recreational
+    location: [500, 250]
+    value: 0.42
+  vegetable_garden:
+    type: green
+    location: [250, 500]
+    value: 0.70
+    plots: 45
+primary_conflicts:
+  - informal_commerce
+  - cultural_norms_divergence
+  - garden_plot_allocation

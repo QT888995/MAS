@@ -1,0 +1,322 @@
+[
+  {
+    "episode_id": "neg_000",
+    "resource": "market_square",
+    "parties": [
+      "commuter_034",
+      "commuter_045"
+    ],
+    "rounds": 3,
+    "agreement_reached": false,
+    "coherence_score": 0.848,
+    "concession_rate": 0.245,
+    "final_sentiment": [
+      0.182,
+      0.269
+    ]
+  },
+  {
+    "episode_id": "neg_001",
+    "resource": "central_garden",
+    "parties": [
+      "commuter_014",
+      "elderly_021"
+    ],
+    "rounds": 1,
+    "agreement_reached": true,
+    "coherence_score": 0.665,
+    "concession_rate": 0.052,
+    "final_sentiment": [
+      0.479,
+      -0.235
+    ]
+  },
+  {
+    "episode_id": "neg_002",
+    "resource": "central_garden",
+    "parties": [
+      "elderly_021",
+      "elderly_032"
+    ],
+    "rounds": 2,
+    "agreement_reached": false,
+    "coherence_score": 0.701,
+    "concession_rate": 0.114,
+    "final_sentiment": [
+      -0.154,
+      0.729
+    ]
+  },
+  {
+    "episode_id": "neg_003",
+    "resource": "market_square",
+    "parties": [
+      "commuter_030",
+      "shop_012"
+    ],
+    "rounds": 1,
+    "agreement_reached": true,
+    "coherence_score": 0.697,
+    "concession_rate": 0.156,
+    "final_sentiment": [
+      0.152,
+      0.65
+    ]
+  },
+  {
+    "episode_id": "neg_004",
+    "resource": "central_garden",
+    "parties": [
+      "elderly_003",
+      "shop_046"
+    ],
+    "rounds": 3,
+    "agreement_reached": true,
+    "coherence_score": 0.512,
+    "concession_rate": 0.107,
+    "final_sentiment": [
+      0.193,
+      0.164
+    ]
+  },
+  {
+    "episode_id": "neg_005",
+    "resource": "community_square",
+    "parties": [
+      "shop_015",
+      "elderly_028"
+    ],
+    "rounds": 5,
+    "agreement_reached": true,
+    "coherence_score": 0.423,
+    "concession_rate": 0.35,
+    "final_sentiment": [
+      0.62,
+      0.766
+    ]
+  },
+  {
+    "episode_id": "neg_006",
+    "resource": "parking_surface",
+    "parties": [
+      "commuter_026",
+      "shop_030"
+    ],
+    "rounds": 2,
+    "agreement_reached": false,
+    "coherence_score": 0.806,
+    "concession_rate": 0.099,
+    "final_sentiment": [
+      -0.298,
+      0.129
+    ]
+  },
+  {
+    "episode_id": "neg_007",
+    "resource": "market_square",
+    "parties": [
+      "family_027",
+      "shop_009"
+    ],
+    "rounds": 2,
+    "agreement_reached": false,
+    "coherence_score": 0.498,
+    "concession_rate": 0.068,
+    "final_sentiment": [
+      0.509,
+      -0.233
+    ]
+  },
+  {
+    "episode_id": "neg_008",
+    "resource": "community_square",
+    "parties": [
+      "elderly_003",
+      "shop_032"
+    ],
+    "rounds": 5,
+    "agreement_reached": true,
+    "coherence_score": 0.426,
+    "concession_rate": 0.202,
+    "final_sentiment": [
+      0.636,
+      -0.225
+    ]
+  },
+  {
+    "episode_id": "neg_009",
+    "resource": "central_garden",
+    "parties": [
+      "commuter_025",
+      "elderly_036"
+    ],
+    "rounds": 2,
+    "agreement_reached": true,
+    "coherence_score": 0.679,
+    "concession_rate": 0.176,
+    "final_sentiment": [
+      0.342,
+      0.275
+    ]
+  },
+  {
+    "episode_id": "neg_010",
+    "resource": "community_square",
+    "parties": [
+      "commuter_042",
+      "family_015"
+    ],
+    "rounds": 3,
+    "agreement_reached": false,
+    "coherence_score": 0.459,
+    "concession_rate": 0.244,
+    "final_sentiment": [
+      0.203,
+      0.722
+    ]
+  },
+  {
+    "episode_id": "neg_011",
+    "resource": "central_garden",
+    "parties": [
+      "elderly_029",
+      "elderly_004"
+    ],
+    "rounds": 5,
+    "agreement_reached": true,
+    "coherence_score": 0.628,
+    "concession_rate": 0.09,
+    "final_sentiment": [
+      0.084,
+      -0.224
+    ]
+  },
+  {
+    "episode_id": "neg_012",
+    "resource": "parking_surface",
+    "parties": [
+      "family_018",
+      "commuter_028"
+    ],
+    "rounds": 5,
+    "agreement_reached": false,
+    "coherence_score": 0.675,
+    "concession_rate": 0.346,
+    "final_sentiment": [
+      0.419,
+      -0.291
+    ]
+  },
+  {
+    "episode_id": "neg_013",
+    "resource": "community_square",
+    "parties": [
+      "elderly_008",
+      "family_007"
+    ],
+    "rounds": 1,
+    "agreement_reached": true,
+    "coherence_score": 0.523,
+    "concession_rate": 0.231,
+    "final_sentiment": [
+      0.489,
+      -0.076
+    ]
+  },
+  {
+    "episode_id": "neg_014",
+    "resource": "community_square",
+    "parties": [
+      "shop_016",
+      "elderly_005"
+    ],
+    "rounds": 4,
+    "agreement_reached": false,
+    "coherence_score": 0.42,
+    "concession_rate": 0.15,
+    "final_sentiment": [
+      -0.156,
+      0.778
+    ]
+  },
+  {
+    "episode_id": "neg_015",
+    "resource": "parking_surface",
+    "parties": [
+      "shop_035",
+      "shop_035"
+    ],
+    "rounds": 1,
+    "agreement_reached": true,
+    "coherence_score": 0.434,
+    "concession_rate": 0.315,
+    "final_sentiment": [
+      0.694,
+      0.3
+    ]
+  },
+  {
+    "episode_id": "neg_016",
+    "resource": "community_square",
+    "parties": [
+      "commuter_027",
+      "commuter_002"
+    ],
+    "rounds": 3,
+    "agreement_reached": false,
+    "coherence_score": 0.805,
+    "concession_rate": 0.289,
+    "final_sentiment": [
+      0.647,
+      0.689
+    ]
+  },
+  {
+    "episode_id": "neg_017",
+    "resource": "parking_surface",
+    "parties": [
+      "commuter_042",
+      "elderly_022"
+    ],
+    "rounds": 5,
+    "agreement_reached": false,
+    "coherence_score": 0.838,
+    "concession_rate": 0.275,
+    "final_sentiment": [
+      0.718,
+      -0.04
+    ]
+  },
+  {
+    "episode_id": "neg_018",
+    "resource": "parking_surface",
+    "parties": [
+      "commuter_026",
+      "elderly_011"
+    ],
+    "rounds": 3,
+    "agreement_reached": false,
+    "coherence_score": 0.761,
+    "concession_rate": 0.309,
+    "final_sentiment": [
+      0.592,
+      -0.007
+    ]
+  },
+  {
+    "episode_id": "neg_019",
+    "resource": "central_garden",
+    "parties": [
+      "shop_002",
+      "shop_014"
+    ],
+    "rounds": 2,
+    "agreement_reached": false,
+    "coherence_score": 0.557,
+    "concession_rate": 0.296,
+    "final_sentiment": [
+      0.658,
+      -0.055
+    ]
+  }
+]

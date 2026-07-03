@@ -1,0 +1,412 @@
+[
+  {
+    "iid": "R002",
+    "role": "elderly",
+    "community": "hangzhou",
+    "top_concern": "safety",
+    "satisfaction_1to5": 1,
+    "conflict_freq": "daily",
+    "willing_to_negotiate": true,
+    "governance_trust_1to5": 2
+  },
+  {
+    "iid": "R003",
+    "role": "young_family",
+    "community": "hangzhou",
+    "top_concern": "cost",
+    "satisfaction_1to5": 1,
+    "conflict_freq": "weekly",
+    "willing_to_negotiate": false,
+    "governance_trust_1to5": 2
+  },
+  {
+    "iid": "R004",
+    "role": "non_car",
+    "community": "hangzhou",
+    "top_concern": "green",
+    "satisfaction_1to5": 1,
+    "conflict_freq": "weekly",
+    "willing_to_negotiate": false,
+    "governance_trust_1to5": 3
+  },
+  {
+    "iid": "R008",
+    "role": "young_family",
+    "community": "hangzhou",
+    "top_concern": "parking",
+    "satisfaction_1to5": 1,
+    "conflict_freq": "weekly",
+    "willing_to_negotiate": false,
+    "governance_trust_1to5": 1
+  },
+  {
+    "iid": "R013",
+    "role": "young_family",
+    "community": "hangzhou",
+    "top_concern": "green",
+    "satisfaction_1to5": 2,
+    "conflict_freq": "rarely",
+    "willing_to_negotiate": false,
+    "governance_trust_1to5": 4
+  },
+  {
+    "iid": "R017",
+    "role": "non_car",
+    "community": "hangzhou",
+    "top_concern": "green",
+    "satisfaction_1to5": 5,
+    "conflict_freq": "daily",
+    "willing_to_negotiate": true,
+    "governance_trust_1to5": 5
+  },
+  {
+    "iid": "R018",
+    "role": "commuter",
+    "community": "hangzhou",
+    "top_concern": "green",
+    "satisfaction_1to5": 1,
+    "conflict_freq": "monthly",
+    "willing_to_negotiate": false,
+    "governance_trust_1to5": 2
+  },
+  {
+    "iid": "R024",
+    "role": "young_family",
+    "community": "hangzhou",
+    "top_concern": "green",
+    "satisfaction_1to5": 4,
+    "conflict_freq": "monthly",
+    "willing_to_negotiate": false,
+    "governance_trust_1to5": 5
+  },
+  {
+    "iid": "R026",
+    "role": "young_family",
+    "community": "hangzhou",
+    "top_concern": "noise",
+    "satisfaction_1to5": 1,
+    "conflict_freq": "daily",
+    "willing_to_negotiate": true,
+    "governance_trust_1to5": 2
+  },
+  {
+    "iid": "R028",
+    "role": "young_family",
+    "community": "hangzhou",
+    "top_concern": "noise",
+    "satisfaction_1to5": 5,
+    "conflict_freq": "rarely",
+    "willing_to_negotiate": true,
+    "governance_trust_1to5": 4
+  },
+  {
+    "iid": "R037",
+    "role": "elderly",
+    "community": "hangzhou",
+    "top_concern": "green",
+    "satisfaction_1to5": 1,
+    "conflict_freq": "daily",
+    "willing_to_negotiate": false,
+    "governance_trust_1to5": 5
+  },
+  {
+    "iid": "R039",
+    "role": "elderly",
+    "community": "hangzhou",
+    "top_concern": "noise",
+    "satisfaction_1to5": 4,
+    "conflict_freq": "daily",
+    "willing_to_negotiate": true,
+    "governance_trust_1to5": 5
+  },
+  {
+    "iid": "R040",
+    "role": "elderly",
+    "community": "hangzhou",
+    "top_concern": "parking",
+    "satisfaction_1to5": 4,
+    "conflict_freq": "monthly",
+    "willing_to_negotiate": false,
+    "governance_trust_1to5": 2
+  },
+  {
+    "iid": "R043",
+    "role": "young_family",
+    "community": "hangzhou",
+    "top_concern": "green",
+    "satisfaction_1to5": 2,
+    "conflict_freq": "monthly",
+    "willing_to_negotiate": true,
+    "governance_trust_1to5": 2
+  },
+  {
+    "iid": "R045",
+    "role": "commuter",
+    "community": "hangzhou",
+    "top_concern": "parking",
+    "satisfaction_1to5": 2,
+    "conflict_freq": "monthly",
+    "willing_to_negotiate": true,
+    "governance_trust_1to5": 1
+  },
+  {
+    "iid": "R047",
+    "role": "commuter",
+    "community": "hangzhou",
+    "top_concern": "safety",
+    "satisfaction_1to5": 3,
+    "conflict_freq": "daily",
+    "willing_to_negotiate": true,
+    "governance_trust_1to5": 4
+  },
+  {
+    "iid": "R049",
+    "role": "non_car",
+    "community": "hangzhou",
+    "top_concern": "safety",
+    "satisfaction_1to5": 5,
+    "conflict_freq": "daily",
+    "willing_to_negotiate": true,
+    "governance_trust_1to5": 1
+  },
+  {
+    "iid": "R050",
+    "role": "young_family",
+    "community": "hangzhou",
+    "top_concern": "parking",
+    "satisfaction_1to5": 3,
+    "conflict_freq": "weekly",
+    "willing_to_negotiate": false,
+    "governance_trust_1to5": 2
+  },
+  {
+    "iid": "R057",
+    "role": "non_car",
+    "community": "hangzhou",
+    "top_concern": "cost",
+    "satisfaction_1to5": 3,
+    "conflict_freq": "daily",
+    "willing_to_negotiate": true,
+    "governance_trust_1to5": 3
+  },
+  {
+    "iid": "R058",
+    "role": "young_family",
+    "community": "hangzhou",
+    "top_concern": "green",
+    "satisfaction_1to5": 1,
+    "conflict_freq": "daily",
+    "willing_to_negotiate": false,
+    "governance_trust_1to5": 3
+  },
+  {
+    "iid": "R062",
+    "role": "commuter",
+    "community": "hangzhou",
+    "top_concern": "safety",
+    "satisfaction_1to5": 3,
+    "conflict_freq": "rarely",
+    "willing_to_negotiate": false,
+    "governance_trust_1to5": 5
+  },
+  {
+    "iid": "R066",
+    "role": "commuter",
+    "community": "hangzhou",
+    "top_concern": "cost",
+    "satisfaction_1to5": 3,
+    "conflict_freq": "daily",
+    "willing_to_negotiate": true,
+    "governance_trust_1to5": 3
+  },
+  {
+    "iid": "R070",
+    "role": "young_family",
+    "community": "hangzhou",
+    "top_concern": "cost",
+    "satisfaction_1to5": 4,
+    "conflict_freq": "daily",
+    "willing_to_negotiate": true,
+    "governance_trust_1to5": 1
+  },
+  {
+    "iid": "R072",
+    "role": "non_car",
+    "community": "hangzhou",
+    "top_concern": "safety",
+    "satisfaction_1to5": 2,
+    "conflict_freq": "rarely",
+    "willing_to_negotiate": false,
+    "governance_trust_1to5": 3
+  },
+  {
+    "iid": "R073",
+    "role": "young_family",
+    "community": "hangzhou",
+    "top_concern": "green",
+    "satisfaction_1to5": 5,
+    "conflict_freq": "rarely",
+    "willing_to_negotiate": true,
+    "governance_trust_1to5": 3
+  },
+  {
+    "iid": "R080",
+    "role": "non_car",
+    "community": "hangzhou",
+    "top_concern": "noise",
+    "satisfaction_1to5": 4,
+    "conflict_freq": "weekly",
+    "willing_to_negotiate": true,
+    "governance_trust_1to5": 4
+  },
+  {
+    "iid": "R086",
+    "role": "elderly",
+    "community": "hangzhou",
+    "top_concern": "noise",
+    "satisfaction_1to5": 4,
+    "conflict_freq": "monthly",
+    "willing_to_negotiate": false,
+    "governance_trust_1to5": 2
+  },
+  {
+    "iid": "R089",
+    "role": "elderly",
+    "community": "hangzhou",
+    "top_concern": "parking",
+    "satisfaction_1to5": 3,
+    "conflict_freq": "rarely",
+    "willing_to_negotiate": false,
+    "governance_trust_1to5": 1
+  },
+  {
+    "iid": "R091",
+    "role": "non_car",
+    "community": "hangzhou",
+    "top_concern": "noise",
+    "satisfaction_1to5": 4,
+    "conflict_freq": "weekly",
+    "willing_to_negotiate": false,
+    "governance_trust_1to5": 5
+  },
+  {
+    "iid": "R100",
+    "role": "elderly",
+    "community": "hangzhou",
+    "top_concern": "noise",
+    "satisfaction_1to5": 3,
+    "conflict_freq": "daily",
+    "willing_to_negotiate": true,
+    "governance_trust_1to5": 2
+  },
+  {
+    "iid": "R101",
+    "role": "young_family",
+    "community": "hangzhou",
+    "top_concern": "safety",
+    "satisfaction_1to5": 3,
+    "conflict_freq": "monthly",
+    "willing_to_negotiate": true,
+    "governance_trust_1to5": 2
+  },
+  {
+    "iid": "R109",
+    "role": "elderly",
+    "community": "hangzhou",
+    "top_concern": "parking",
+    "satisfaction_1to5": 2,
+    "conflict_freq": "weekly",
+    "willing_to_negotiate": false,
+    "governance_trust_1to5": 1
+  },
+  {
+    "iid": "R112",
+    "role": "commuter",
+    "community": "hangzhou",
+    "top_concern": "green",
+    "satisfaction_1to5": 4,
+    "conflict_freq": "daily",
+    "willing_to_negotiate": true,
+    "governance_trust_1to5": 3
+  },
+  {
+    "iid": "R116",
+    "role": "elderly",
+    "community": "hangzhou",
+    "top_concern": "parking",
+    "satisfaction_1to5": 4,
+    "conflict_freq": "monthly",
+    "willing_to_negotiate": false,
+    "governance_trust_1to5": 1
+  },
+  {
+    "iid": "R119",
+    "role": "non_car",
+    "community": "hangzhou",
+    "top_concern": "safety",
+    "satisfaction_1to5": 1,
+    "conflict_freq": "rarely",
+    "willing_to_negotiate": false,
+    "governance_trust_1to5": 4
+  },
+  {
+    "iid": "PM02",
+    "role": "property_manager",
+    "community": "hangzhou",
+    "top_challenge": "fee_collection",
+    "avg_complaints_per_week": 34
+  },
+  {
+    "iid": "PM05",
+    "role": "property_manager",
+    "community": "hangzhou",
+    "top_challenge": "fee_collection",
+    "avg_complaints_per_week": 39
+  },
+  {
+    "iid": "PM08",
+    "role": "property_manager",
+    "community": "hangzhou",
+    "top_challenge": "complaint_volume",
+    "avg_complaints_per_week": 33
+  },
+  {
+    "iid": "PM10",
+    "role": "property_manager",
+    "community": "hangzhou",
+    "top_challenge": "fee_collection",
+    "avg_complaints_per_week": 23
+  },
+  {
+    "iid": "PM13",
+    "role": "property_manager",
+    "community": "hangzhou",
+    "top_challenge": "fee_collection",
+    "avg_complaints_per_week": 24
+  },
+  {
+    "iid": "PM14",
+    "role": "property_manager",
+    "community": "hangzhou",
+    "top_challenge": "fee_collection",
+    "avg_complaints_per_week": 40
+  },
+  {
+    "iid": "NC04",
+    "role": "committee_official",
+    "community": "hangzhou",
+    "mediation_success_rate": 0.45
+  },
+  {
+    "iid": "NC05",
+    "role": "committee_official",
+    "community": "hangzhou",
+    "mediation_success_rate": 0.44
+  },
+  {
+    "iid": "NC09",
+    "role": "committee_official",
+    "community": "hangzhou",
+    "mediation_success_rate": 0.55
+  }
+]

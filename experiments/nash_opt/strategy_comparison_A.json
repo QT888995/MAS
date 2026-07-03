@@ -1,0 +1,68 @@
+[
+  {
+    "strategy": "no_intervention",
+    "ge": 28.8,
+    "welfare": 3.07,
+    "ir_pct": 81.2,
+    "neg": 0.062,
+    "fairness_gini": 0.234,
+    "cost_efficiency": 0.74,
+    "stakeholder_satisfaction": 0.85,
+    "long_term_stability": 0.539
+  },
+  {
+    "strategy": "static_regulation",
+    "ge": 19.0,
+    "welfare": 3.08,
+    "ir_pct": 79.7,
+    "neg": 0.091,
+    "fairness_gini": 0.057,
+    "cost_efficiency": 0.429,
+    "stakeholder_satisfaction": 0.72,
+    "long_term_stability": 0.745
+  },
+  {
+    "strategy": "time_sharing",
+    "ge": 9.9,
+    "welfare": 4.53,
+    "ir_pct": 95.0,
+    "neg": 0.041,
+    "fairness_gini": 0.251,
+    "cost_efficiency": 0.754,
+    "stakeholder_satisfaction": 0.57,
+    "long_term_stability": 0.57
+  },
+  {
+    "strategy": "compensation",
+    "ge": 43.1,
+    "welfare": 3.88,
+    "ir_pct": 76.4,
+    "neg": 0.05,
+    "fairness_gini": 0.262,
+    "cost_efficiency": 0.692,
+    "stakeholder_satisfaction": 0.8,
+    "long_term_stability": 0.828
+  },
+  {
+    "strategy": "random_policy",
+    "ge": 24.1,
+    "welfare": 5.53,
+    "ir_pct": 83.8,
+    "neg": 0.095,
+    "fairness_gini": 0.257,
+    "cost_efficiency": 0.702,
+    "stakeholder_satisfaction": 0.83,
+    "long_term_stability": 0.76
+  },
+  {
+    "strategy": "nash_opt",
+    "ge": 31.7,
+    "welfare": 3.12,
+    "ir_pct": 79.9,
+    "neg": 0.069,
+    "fairness_gini": 0.07,
+    "cost_efficiency": 0.451,
+    "stakeholder_satisfaction": 0.45,
+    "long_term_stability": 0.625
+  }
+]

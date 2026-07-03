@@ -1,0 +1,21 @@
+sweep_name: llm_comparison
+backbones:
+  - name: gpt-4
+    provider: openai
+    cost_per_1k_tokens: 0.03
+  - name: gpt-3.5-turbo
+    provider: openai
+    cost_per_1k_tokens: 0.0015
+  - name: claude-3-sonnet
+    provider: anthropic
+    cost_per_1k_tokens: 0.015
+  - name: llama-3-70b
+    provider: local
+    cost_per_1k_tokens: 0.002
+  - name: qwen-2.5-72b
+    provider: dashscope
+    cost_per_1k_tokens: 0.0018
+scenarios: [A, B, C]
+seeds: [42, 123, 456, 789, 1024]
+T: 100
+R: 5

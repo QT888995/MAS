@@ -1,0 +1,37 @@
+[
+  {
+    "backbone": "gpt-4",
+    "bas": 87.6,
+    "ci": 0.25,
+    "ge": 41.3,
+    "cost_usd": 48.2
+  },
+  {
+    "backbone": "claude-3-sonnet",
+    "bas": 85.9,
+    "ci": 0.27,
+    "ge": 39.1,
+    "cost_usd": 32.5
+  },
+  {
+    "backbone": "llama-3-70b",
+    "bas": 82.4,
+    "ci": 0.3,
+    "ge": 35.7,
+    "cost_usd": 8.3
+  },
+  {
+    "backbone": "qwen-2.5-72b",
+    "bas": 83.1,
+    "ci": 0.29,
+    "ge": 36.4,
+    "cost_usd": 7.6
+  },
+  {
+    "backbone": "gpt-3.5-turbo",
+    "bas": 78.3,
+    "ci": 0.34,
+    "ge": 30.2,
+    "cost_usd": 5.1
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "R": 1,
+    "agreement_rate": 0.474
+  },
+  {
+    "R": 2,
+    "agreement_rate": 0.555
+  },
+  {
+    "R": 3,
+    "agreement_rate": 0.604
+  },
+  {
+    "R": 5,
+    "agreement_rate": 0.652
+  },
+  {
+    "R": 7,
+    "agreement_rate": 0.67
+  },
+  {
+    "R": 10,
+    "agreement_rate": 0.678
+  }
+]

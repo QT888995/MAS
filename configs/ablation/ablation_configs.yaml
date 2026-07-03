@@ -1,0 +1,73 @@
+ablation_study:
+  full_pipeline:
+    persona_memory: true
+    spatial_awareness: true
+    emotional_tracking: true
+    negotiation: true
+    nash_optimization: true
+    spatial_externality: true
+    llm_backbone: gpt-4
+
+  no_persona:
+    persona_memory: false
+    spatial_awareness: true
+    emotional_tracking: true
+    negotiation: true
+    nash_optimization: true
+    spatial_externality: true
+    llm_backbone: gpt-4
+
+  no_spatial:
+    persona_memory: true
+    spatial_awareness: false
+    emotional_tracking: true
+    negotiation: true
+    nash_optimization: true
+    spatial_externality: true
+    llm_backbone: gpt-4
+
+  no_emotion:
+    persona_memory: true
+    spatial_awareness: true
+    emotional_tracking: false
+    negotiation: true
+    nash_optimization: true
+    spatial_externality: true
+    llm_backbone: gpt-4
+
+  no_negotiation:
+    persona_memory: true
+    spatial_awareness: true
+    emotional_tracking: true
+    negotiation: false
+    nash_optimization: true
+    spatial_externality: true
+    llm_backbone: gpt-4
+
+  no_nash:
+    persona_memory: true
+    spatial_awareness: true
+    emotional_tracking: true
+    negotiation: true
+    nash_optimization: false
+    spatial_externality: true
+    llm_backbone: gpt-4
+
+  no_externality:
+    persona_memory: true
+    spatial_awareness: true
+    emotional_tracking: true
+    negotiation: true
+    nash_optimization: true
+    spatial_externality: false
+    llm_backbone: gpt-4
+
+  rule_based:
+    persona_memory: false
+    spatial_awareness: true
+    emotional_tracking: false
+    negotiation: false
+    nash_optimization: false
+    spatial_externality: true
+    llm_backbone: null
+    agent_type: rule_based

@@ -1,0 +1,119 @@
+{
+  "scenario": "A",
+  "optimal_policy": {
+    "parking_ratio": 0.561,
+    "green_ratio": 0.496,
+    "compensation": 207.2,
+    "penalty_level": "fine",
+    "timeshare_type": "rotating",
+    "noise_hours": "7-9"
+  },
+  "ge": 41.9,
+  "welfare": 5.41,
+  "ir_satisfaction": 98.5,
+  "final_neg": 0.066,
+  "pareto_front": [
+    {
+      "ge": 34.4,
+      "cost": 0.66
+    },
+    {
+      "ge": 21.1,
+      "cost": 0.28
+    },
+    {
+      "ge": 27.2,
+      "cost": 0.16
+    },
+    {
+      "ge": 25.8,
+      "cost": 0.18
+    },
+    {
+      "ge": 26.9,
+      "cost": 0.61
+    },
+    {
+      "ge": 29.1,
+      "cost": 0.4
+    },
+    {
+      "ge": 25.2,
+      "cost": 0.31
+    },
+    {
+      "ge": 43.4,
+      "cost": 0.62
+    },
+    {
+      "ge": 35.2,
+      "cost": 0.24
+    },
+    {
+      "ge": 38.2,
+      "cost": 0.23
+    },
+    {
+      "ge": 29.5,
+      "cost": 0.89
+    },
+    {
+      "ge": 36.0,
+      "cost": 0.55
+    },
+    {
+      "ge": 37.1,
+      "cost": 0.77
+    },
+    {
+      "ge": 39.4,
+      "cost": 0.28
+    },
+    {
+      "ge": 20.8,
+      "cost": 0.35
+    },
+    {
+      "ge": 26.7,
+      "cost": 0.27
+    },
+    {
+      "ge": 43.6,
+      "cost": 0.8
+    },
+    {
+      "ge": 27.9,
+      "cost": 0.62
+    },
+    {
+      "ge": 29.9,
+      "cost": 0.83
+    },
+    {
+      "ge": 31.5,
+      "cost": 0.31
+    },
+    {
+      "ge": 26.2,
+      "cost": 0.55
+    },
+    {
+      "ge": 26.6,
+      "cost": 0.57
+    },
+    {
+      "ge": 42.4,
+      "cost": 0.42
+    },
+    {
+      "ge": 25.5,
+      "cost": 0.9
+    },
+    {
+      "ge": 32.7,
+      "cost": 0.17
+    }
+  ],
+  "bo_iterations": 100,
+  "convergence_round": 56
+}

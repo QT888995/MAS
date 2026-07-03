@@ -1,0 +1,480 @@
+[
+  {
+    "iid": "R001",
+    "role": "elderly",
+    "community": "xian",
+    "top_concern": "green",
+    "satisfaction_1to5": 2,
+    "conflict_freq": "weekly",
+    "willing_to_negotiate": true,
+    "governance_trust_1to5": 1
+  },
+  {
+    "iid": "R005",
+    "role": "commuter",
+    "community": "xian",
+    "top_concern": "noise",
+    "satisfaction_1to5": 3,
+    "conflict_freq": "daily",
+    "willing_to_negotiate": true,
+    "governance_trust_1to5": 4
+  },
+  {
+    "iid": "R009",
+    "role": "young_family",
+    "community": "xian",
+    "top_concern": "safety",
+    "satisfaction_1to5": 3,
+    "conflict_freq": "rarely",
+    "willing_to_negotiate": false,
+    "governance_trust_1to5": 2
+  },
+  {
+    "iid": "R011",
+    "role": "young_family",
+    "community": "xian",
+    "top_concern": "safety",
+    "satisfaction_1to5": 4,
+    "conflict_freq": "monthly",
+    "willing_to_negotiate": true,
+    "governance_trust_1to5": 3
+  },
+  {
+    "iid": "R012",
+    "role": "elderly",
+    "community": "xian",
+    "top_concern": "parking",
+    "satisfaction_1to5": 3,
+    "conflict_freq": "rarely",
+    "willing_to_negotiate": false,
+    "governance_trust_1to5": 1
+  },
+  {
+    "iid": "R016",
+    "role": "elderly",
+    "community": "xian",
+    "top_concern": "noise",
+    "satisfaction_1to5": 4,
+    "conflict_freq": "daily",
+    "willing_to_negotiate": false,
+    "governance_trust_1to5": 4
+  },
+  {
+    "iid": "R019",
+    "role": "non_car",
+    "community": "xian",
+    "top_concern": "green",
+    "satisfaction_1to5": 5,
+    "conflict_freq": "weekly",
+    "willing_to_negotiate": true,
+    "governance_trust_1to5": 3
+  },
+  {
+    "iid": "R020",
+    "role": "young_family",
+    "community": "xian",
+    "top_concern": "green",
+    "satisfaction_1to5": 2,
+    "conflict_freq": "daily",
+    "willing_to_negotiate": false,
+    "governance_trust_1to5": 4
+  },
+  {
+    "iid": "R021",
+    "role": "elderly",
+    "community": "xian",
+    "top_concern": "green",
+    "satisfaction_1to5": 3,
+    "conflict_freq": "weekly",
+    "willing_to_negotiate": true,
+    "governance_trust_1to5": 2
+  },
+  {
+    "iid": "R022",
+    "role": "elderly",
+    "community": "xian",
+    "top_concern": "safety",
+    "satisfaction_1to5": 1,
+    "conflict_freq": "weekly",
+    "willing_to_negotiate": true,
+    "governance_trust_1to5": 4
+  },
+  {
+    "iid": "R025",
+    "role": "non_car",
+    "community": "xian",
+    "top_concern": "noise",
+    "satisfaction_1to5": 2,
+    "conflict_freq": "daily",
+    "willing_to_negotiate": false,
+    "governance_trust_1to5": 1
+  },
+  {
+    "iid": "R027",
+    "role": "elderly",
+    "community": "xian",
+    "top_concern": "green",
+    "satisfaction_1to5": 1,
+    "conflict_freq": "weekly",
+    "willing_to_negotiate": false,
+    "governance_trust_1to5": 4
+  },
+  {
+    "iid": "R029",
+    "role": "non_car",
+    "community": "xian",
+    "top_concern": "parking",
+    "satisfaction_1to5": 1,
+    "conflict_freq": "rarely",
+    "willing_to_negotiate": false,
+    "governance_trust_1to5": 4
+  },
+  {
+    "iid": "R031",
+    "role": "elderly",
+    "community": "xian",
+    "top_concern": "noise",
+    "satisfaction_1to5": 2,
+    "conflict_freq": "rarely",
+    "willing_to_negotiate": true,
+    "governance_trust_1to5": 4
+  },
+  {
+    "iid": "R033",
+    "role": "elderly",
+    "community": "xian",
+    "top_concern": "cost",
+    "satisfaction_1to5": 1,
+    "conflict_freq": "daily",
+    "willing_to_negotiate": true,
+    "governance_trust_1to5": 2
+  },
+  {
+    "iid": "R035",
+    "role": "non_car",
+    "community": "xian",
+    "top_concern": "safety",
+    "satisfaction_1to5": 3,
+    "conflict_freq": "rarely",
+    "willing_to_negotiate": false,
+    "governance_trust_1to5": 4
+  },
+  {
+    "iid": "R036",
+    "role": "non_car",
+    "community": "xian",
+    "top_concern": "noise",
+    "satisfaction_1to5": 3,
+    "conflict_freq": "weekly",
+    "willing_to_negotiate": true,
+    "governance_trust_1to5": 5
+  },
+  {
+    "iid": "R038",
+    "role": "young_family",
+    "community": "xian",
+    "top_concern": "cost",
+    "satisfaction_1to5": 1,
+    "conflict_freq": "weekly",
+    "willing_to_negotiate": true,
+    "governance_trust_1to5": 5
+  },
+  {
+    "iid": "R041",
+    "role": "commuter",
+    "community": "xian",
+    "top_concern": "green",
+    "satisfaction_1to5": 4,
+    "conflict_freq": "weekly",
+    "willing_to_negotiate": false,
+    "governance_trust_1to5": 4
+  },
+  {
+    "iid": "R042",
+    "role": "commuter",
+    "community": "xian",
+    "top_concern": "parking",
+    "satisfaction_1to5": 4,
+    "conflict_freq": "daily",
+    "willing_to_negotiate": true,
+    "governance_trust_1to5": 5
+  },
+  {
+    "iid": "R048",
+    "role": "commuter",
+    "community": "xian",
+    "top_concern": "parking",
+    "satisfaction_1to5": 3,
+    "conflict_freq": "weekly",
+    "willing_to_negotiate": false,
+    "governance_trust_1to5": 2
+  },
+  {
+    "iid": "R054",
+    "role": "commuter",
+    "community": "xian",
+    "top_concern": "parking",
+    "satisfaction_1to5": 4,
+    "conflict_freq": "daily",
+    "willing_to_negotiate": false,
+    "governance_trust_1to5": 2
+  },
+  {
+    "iid": "R061",
+    "role": "non_car",
+    "community": "xian",
+    "top_concern": "green",
+    "satisfaction_1to5": 5,
+    "conflict_freq": "monthly",
+    "willing_to_negotiate": true,
+    "governance_trust_1to5": 3
+  },
+  {
+    "iid": "R063",
+    "role": "young_family",
+    "community": "xian",
+    "top_concern": "safety",
+    "satisfaction_1to5": 4,
+    "conflict_freq": "weekly",
+    "willing_to_negotiate": false,
+    "governance_trust_1to5": 4
+  },
+  {
+    "iid": "R067",
+    "role": "young_family",
+    "community": "xian",
+    "top_concern": "noise",
+    "satisfaction_1to5": 1,
+    "conflict_freq": "daily",
+    "willing_to_negotiate": true,
+    "governance_trust_1to5": 4
+  },
+  {
+    "iid": "R069",
+    "role": "non_car",
+    "community": "xian",
+    "top_concern": "noise",
+    "satisfaction_1to5": 1,
+    "conflict_freq": "daily",
+    "willing_to_negotiate": false,
+    "governance_trust_1to5": 2
+  },
+  {
+    "iid": "R071",
+    "role": "non_car",
+    "community": "xian",
+    "top_concern": "safety",
+    "satisfaction_1to5": 5,
+    "conflict_freq": "monthly",
+    "willing_to_negotiate": false,
+    "governance_trust_1to5": 5
+  },
+  {
+    "iid": "R074",
+    "role": "non_car",
+    "community": "xian",
+    "top_concern": "green",
+    "satisfaction_1to5": 2,
+    "conflict_freq": "monthly",
+    "willing_to_negotiate": false,
+    "governance_trust_1to5": 3
+  },
+  {
+    "iid": "R075",
+    "role": "elderly",
+    "community": "xian",
+    "top_concern": "noise",
+    "satisfaction_1to5": 2,
+    "conflict_freq": "rarely",
+    "willing_to_negotiate": true,
+    "governance_trust_1to5": 2
+  },
+  {
+    "iid": "R081",
+    "role": "elderly",
+    "community": "xian",
+    "top_concern": "safety",
+    "satisfaction_1to5": 2,
+    "conflict_freq": "rarely",
+    "willing_to_negotiate": true,
+    "governance_trust_1to5": 1
+  },
+  {
+    "iid": "R085",
+    "role": "young_family",
+    "community": "xian",
+    "top_concern": "cost",
+    "satisfaction_1to5": 2,
+    "conflict_freq": "weekly",
+    "willing_to_negotiate": true,
+    "governance_trust_1to5": 4
+  },
+  {
+    "iid": "R087",
+    "role": "elderly",
+    "community": "xian",
+    "top_concern": "green",
+    "satisfaction_1to5": 1,
+    "conflict_freq": "daily",
+    "willing_to_negotiate": false,
+    "governance_trust_1to5": 5
+  },
+  {
+    "iid": "R090",
+    "role": "commuter",
+    "community": "xian",
+    "top_concern": "safety",
+    "satisfaction_1to5": 4,
+    "conflict_freq": "daily",
+    "willing_to_negotiate": false,
+    "governance_trust_1to5": 3
+  },
+  {
+    "iid": "R096",
+    "role": "young_family",
+    "community": "xian",
+    "top_concern": "noise",
+    "satisfaction_1to5": 4,
+    "conflict_freq": "rarely",
+    "willing_to_negotiate": true,
+    "governance_trust_1to5": 4
+  },
+  {
+    "iid": "R102",
+    "role": "commuter",
+    "community": "xian",
+    "top_concern": "green",
+    "satisfaction_1to5": 2,
+    "conflict_freq": "monthly",
+    "willing_to_negotiate": true,
+    "governance_trust_1to5": 5
+  },
+  {
+    "iid": "R104",
+    "role": "elderly",
+    "community": "xian",
+    "top_concern": "cost",
+    "satisfaction_1to5": 3,
+    "conflict_freq": "rarely",
+    "willing_to_negotiate": false,
+    "governance_trust_1to5": 4
+  },
+  {
+    "iid": "R105",
+    "role": "commuter",
+    "community": "xian",
+    "top_concern": "parking",
+    "satisfaction_1to5": 3,
+    "conflict_freq": "rarely",
+    "willing_to_negotiate": true,
+    "governance_trust_1to5": 1
+  },
+  {
+    "iid": "R107",
+    "role": "commuter",
+    "community": "xian",
+    "top_concern": "noise",
+    "satisfaction_1to5": 1,
+    "conflict_freq": "rarely",
+    "willing_to_negotiate": true,
+    "governance_trust_1to5": 5
+  },
+  {
+    "iid": "R110",
+    "role": "young_family",
+    "community": "xian",
+    "top_concern": "noise",
+    "satisfaction_1to5": 5,
+    "conflict_freq": "daily",
+    "willing_to_negotiate": true,
+    "governance_trust_1to5": 1
+  },
+  {
+    "iid": "R114",
+    "role": "young_family",
+    "community": "xian",
+    "top_concern": "parking",
+    "satisfaction_1to5": 2,
+    "conflict_freq": "monthly",
+    "willing_to_negotiate": false,
+    "governance_trust_1to5": 4
+  },
+  {
+    "iid": "R117",
+    "role": "elderly",
+    "community": "xian",
+    "top_concern": "cost",
+    "satisfaction_1to5": 5,
+    "conflict_freq": "daily",
+    "willing_to_negotiate": false,
+    "governance_trust_1to5": 5
+  },
+  {
+    "iid": "R118",
+    "role": "elderly",
+    "community": "xian",
+    "top_concern": "safety",
+    "satisfaction_1to5": 5,
+    "conflict_freq": "rarely",
+    "willing_to_negotiate": false,
+    "governance_trust_1to5": 2
+  },
+  {
+    "iid": "PM03",
+    "role": "property_manager",
+    "community": "xian",
+    "top_challenge": "complaint_volume",
+    "avg_complaints_per_week": 21
+  },
+  {
+    "iid": "PM07",
+    "role": "property_manager",
+    "community": "xian",
+    "top_challenge": "regulation_enforcement",
+    "avg_complaints_per_week": 28
+  },
+  {
+    "iid": "PM09",
+    "role": "property_manager",
+    "community": "xian",
+    "top_challenge": "fee_collection",
+    "avg_complaints_per_week": 22
+  },
+  {
+    "iid": "PM12",
+    "role": "property_manager",
+    "community": "xian",
+    "top_challenge": "fee_collection",
+    "avg_complaints_per_week": 20
+  },
+  {
+    "iid": "NC01",
+    "role": "committee_official",
+    "community": "xian",
+    "mediation_success_rate": 0.53
+  },
+  {
+    "iid": "NC02",
+    "role": "committee_official",
+    "community": "xian",
+    "mediation_success_rate": 0.62
+  },
+  {
+    "iid": "NC03",
+    "role": "committee_official",
+    "community": "xian",
+    "mediation_success_rate": 0.55
+  },
+  {
+    "iid": "NC07",
+    "role": "committee_official",
+    "community": "xian",
+    "mediation_success_rate": 0.53
+  },
+  {
+    "iid": "NC08",
+    "role": "committee_official",
+    "community": "xian",
+    "mediation_success_rate": 0.49
+  }
+]

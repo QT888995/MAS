@@ -1,0 +1,32 @@
+scenario: B
+name: midrise_family
+grid_shape: [18, 22]
+cell_size: 50.0
+n_agents: 50
+population:
+  elderly_resident: 12
+  young_family: 14
+  car_commuter: 8
+  non_car_resident: 10
+  property_manager: 2
+  committee_official: 2
+  shop_owner: 2
+resources:
+  community_square:
+    type: recreational
+    location: [400, 450]
+    value: 0.80
+    area_sqm: 2000
+  fitness_trail:
+    type: recreational
+    location: [200, 600]
+    value: 0.55
+  surface_parking:
+    type: parking
+    location: [350, 150]
+    value: 0.65
+    spaces_per_household: 0.6
+primary_conflicts:
+  - plaza_dancing_noise
+  - illegal_parking_on_green
+  - pet_management

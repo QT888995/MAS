@@ -1,0 +1,473 @@
+[
+  {
+    "iid": "R006",
+    "role": "elderly",
+    "community": "chengdu",
+    "top_concern": "green",
+    "satisfaction_1to5": 5,
+    "conflict_freq": "monthly",
+    "willing_to_negotiate": true,
+    "governance_trust_1to5": 4
+  },
+  {
+    "iid": "R007",
+    "role": "elderly",
+    "community": "chengdu",
+    "top_concern": "parking",
+    "satisfaction_1to5": 5,
+    "conflict_freq": "monthly",
+    "willing_to_negotiate": false,
+    "governance_trust_1to5": 5
+  },
+  {
+    "iid": "R010",
+    "role": "commuter",
+    "community": "chengdu",
+    "top_concern": "noise",
+    "satisfaction_1to5": 3,
+    "conflict_freq": "daily",
+    "willing_to_negotiate": true,
+    "governance_trust_1to5": 5
+  },
+  {
+    "iid": "R014",
+    "role": "young_family",
+    "community": "chengdu",
+    "top_concern": "noise",
+    "satisfaction_1to5": 2,
+    "conflict_freq": "monthly",
+    "willing_to_negotiate": false,
+    "governance_trust_1to5": 5
+  },
+  {
+    "iid": "R015",
+    "role": "non_car",
+    "community": "chengdu",
+    "top_concern": "noise",
+    "satisfaction_1to5": 2,
+    "conflict_freq": "rarely",
+    "willing_to_negotiate": true,
+    "governance_trust_1to5": 1
+  },
+  {
+    "iid": "R023",
+    "role": "young_family",
+    "community": "chengdu",
+    "top_concern": "cost",
+    "satisfaction_1to5": 5,
+    "conflict_freq": "rarely",
+    "willing_to_negotiate": true,
+    "governance_trust_1to5": 5
+  },
+  {
+    "iid": "R030",
+    "role": "non_car",
+    "community": "chengdu",
+    "top_concern": "parking",
+    "satisfaction_1to5": 1,
+    "conflict_freq": "daily",
+    "willing_to_negotiate": false,
+    "governance_trust_1to5": 3
+  },
+  {
+    "iid": "R032",
+    "role": "young_family",
+    "community": "chengdu",
+    "top_concern": "safety",
+    "satisfaction_1to5": 2,
+    "conflict_freq": "daily",
+    "willing_to_negotiate": false,
+    "governance_trust_1to5": 5
+  },
+  {
+    "iid": "R034",
+    "role": "non_car",
+    "community": "chengdu",
+    "top_concern": "safety",
+    "satisfaction_1to5": 2,
+    "conflict_freq": "rarely",
+    "willing_to_negotiate": true,
+    "governance_trust_1to5": 2
+  },
+  {
+    "iid": "R044",
+    "role": "commuter",
+    "community": "chengdu",
+    "top_concern": "noise",
+    "satisfaction_1to5": 4,
+    "conflict_freq": "monthly",
+    "willing_to_negotiate": true,
+    "governance_trust_1to5": 5
+  },
+  {
+    "iid": "R046",
+    "role": "young_family",
+    "community": "chengdu",
+    "top_concern": "green",
+    "satisfaction_1to5": 5,
+    "conflict_freq": "weekly",
+    "willing_to_negotiate": false,
+    "governance_trust_1to5": 2
+  },
+  {
+    "iid": "R051",
+    "role": "elderly",
+    "community": "chengdu",
+    "top_concern": "green",
+    "satisfaction_1to5": 1,
+    "conflict_freq": "monthly",
+    "willing_to_negotiate": true,
+    "governance_trust_1to5": 2
+  },
+  {
+    "iid": "R052",
+    "role": "elderly",
+    "community": "chengdu",
+    "top_concern": "cost",
+    "satisfaction_1to5": 4,
+    "conflict_freq": "weekly",
+    "willing_to_negotiate": true,
+    "governance_trust_1to5": 2
+  },
+  {
+    "iid": "R053",
+    "role": "young_family",
+    "community": "chengdu",
+    "top_concern": "parking",
+    "satisfaction_1to5": 2,
+    "conflict_freq": "monthly",
+    "willing_to_negotiate": false,
+    "governance_trust_1to5": 2
+  },
+  {
+    "iid": "R055",
+    "role": "young_family",
+    "community": "chengdu",
+    "top_concern": "green",
+    "satisfaction_1to5": 3,
+    "conflict_freq": "weekly",
+    "willing_to_negotiate": true,
+    "governance_trust_1to5": 1
+  },
+  {
+    "iid": "R056",
+    "role": "young_family",
+    "community": "chengdu",
+    "top_concern": "green",
+    "satisfaction_1to5": 3,
+    "conflict_freq": "daily",
+    "willing_to_negotiate": false,
+    "governance_trust_1to5": 3
+  },
+  {
+    "iid": "R059",
+    "role": "commuter",
+    "community": "chengdu",
+    "top_concern": "cost",
+    "satisfaction_1to5": 5,
+    "conflict_freq": "daily",
+    "willing_to_negotiate": false,
+    "governance_trust_1to5": 5
+  },
+  {
+    "iid": "R060",
+    "role": "young_family",
+    "community": "chengdu",
+    "top_concern": "parking",
+    "satisfaction_1to5": 4,
+    "conflict_freq": "daily",
+    "willing_to_negotiate": true,
+    "governance_trust_1to5": 3
+  },
+  {
+    "iid": "R064",
+    "role": "elderly",
+    "community": "chengdu",
+    "top_concern": "green",
+    "satisfaction_1to5": 2,
+    "conflict_freq": "rarely",
+    "willing_to_negotiate": false,
+    "governance_trust_1to5": 4
+  },
+  {
+    "iid": "R065",
+    "role": "non_car",
+    "community": "chengdu",
+    "top_concern": "noise",
+    "satisfaction_1to5": 5,
+    "conflict_freq": "rarely",
+    "willing_to_negotiate": true,
+    "governance_trust_1to5": 1
+  },
+  {
+    "iid": "R068",
+    "role": "elderly",
+    "community": "chengdu",
+    "top_concern": "safety",
+    "satisfaction_1to5": 5,
+    "conflict_freq": "weekly",
+    "willing_to_negotiate": false,
+    "governance_trust_1to5": 4
+  },
+  {
+    "iid": "R076",
+    "role": "elderly",
+    "community": "chengdu",
+    "top_concern": "safety",
+    "satisfaction_1to5": 3,
+    "conflict_freq": "rarely",
+    "willing_to_negotiate": false,
+    "governance_trust_1to5": 1
+  },
+  {
+    "iid": "R077",
+    "role": "young_family",
+    "community": "chengdu",
+    "top_concern": "safety",
+    "satisfaction_1to5": 5,
+    "conflict_freq": "daily",
+    "willing_to_negotiate": false,
+    "governance_trust_1to5": 4
+  },
+  {
+    "iid": "R078",
+    "role": "elderly",
+    "community": "chengdu",
+    "top_concern": "green",
+    "satisfaction_1to5": 4,
+    "conflict_freq": "rarely",
+    "willing_to_negotiate": true,
+    "governance_trust_1to5": 4
+  },
+  {
+    "iid": "R079",
+    "role": "young_family",
+    "community": "chengdu",
+    "top_concern": "safety",
+    "satisfaction_1to5": 4,
+    "conflict_freq": "daily",
+    "willing_to_negotiate": false,
+    "governance_trust_1to5": 3
+  },
+  {
+    "iid": "R082",
+    "role": "commuter",
+    "community": "chengdu",
+    "top_concern": "green",
+    "satisfaction_1to5": 2,
+    "conflict_freq": "rarely",
+    "willing_to_negotiate": false,
+    "governance_trust_1to5": 3
+  },
+  {
+    "iid": "R083",
+    "role": "non_car",
+    "community": "chengdu",
+    "top_concern": "safety",
+    "satisfaction_1to5": 3,
+    "conflict_freq": "daily",
+    "willing_to_negotiate": false,
+    "governance_trust_1to5": 1
+  },
+  {
+    "iid": "R084",
+    "role": "elderly",
+    "community": "chengdu",
+    "top_concern": "noise",
+    "satisfaction_1to5": 1,
+    "conflict_freq": "daily",
+    "willing_to_negotiate": true,
+    "governance_trust_1to5": 2
+  },
+  {
+    "iid": "R088",
+    "role": "non_car",
+    "community": "chengdu",
+    "top_concern": "noise",
+    "satisfaction_1to5": 1,
+    "conflict_freq": "weekly",
+    "willing_to_negotiate": true,
+    "governance_trust_1to5": 3
+  },
+  {
+    "iid": "R092",
+    "role": "non_car",
+    "community": "chengdu",
+    "top_concern": "safety",
+    "satisfaction_1to5": 5,
+    "conflict_freq": "monthly",
+    "willing_to_negotiate": false,
+    "governance_trust_1to5": 2
+  },
+  {
+    "iid": "R093",
+    "role": "elderly",
+    "community": "chengdu",
+    "top_concern": "safety",
+    "satisfaction_1to5": 2,
+    "conflict_freq": "rarely",
+    "willing_to_negotiate": false,
+    "governance_trust_1to5": 3
+  },
+  {
+    "iid": "R094",
+    "role": "elderly",
+    "community": "chengdu",
+    "top_concern": "green",
+    "satisfaction_1to5": 2,
+    "conflict_freq": "rarely",
+    "willing_to_negotiate": true,
+    "governance_trust_1to5": 3
+  },
+  {
+    "iid": "R095",
+    "role": "commuter",
+    "community": "chengdu",
+    "top_concern": "green",
+    "satisfaction_1to5": 5,
+    "conflict_freq": "monthly",
+    "willing_to_negotiate": true,
+    "governance_trust_1to5": 5
+  },
+  {
+    "iid": "R097",
+    "role": "non_car",
+    "community": "chengdu",
+    "top_concern": "parking",
+    "satisfaction_1to5": 1,
+    "conflict_freq": "monthly",
+    "willing_to_negotiate": true,
+    "governance_trust_1to5": 4
+  },
+  {
+    "iid": "R098",
+    "role": "young_family",
+    "community": "chengdu",
+    "top_concern": "cost",
+    "satisfaction_1to5": 3,
+    "conflict_freq": "rarely",
+    "willing_to_negotiate": false,
+    "governance_trust_1to5": 4
+  },
+  {
+    "iid": "R099",
+    "role": "commuter",
+    "community": "chengdu",
+    "top_concern": "safety",
+    "satisfaction_1to5": 3,
+    "conflict_freq": "monthly",
+    "willing_to_negotiate": false,
+    "governance_trust_1to5": 2
+  },
+  {
+    "iid": "R103",
+    "role": "young_family",
+    "community": "chengdu",
+    "top_concern": "parking",
+    "satisfaction_1to5": 1,
+    "conflict_freq": "monthly",
+    "willing_to_negotiate": true,
+    "governance_trust_1to5": 4
+  },
+  {
+    "iid": "R106",
+    "role": "non_car",
+    "community": "chengdu",
+    "top_concern": "parking",
+    "satisfaction_1to5": 5,
+    "conflict_freq": "daily",
+    "willing_to_negotiate": true,
+    "governance_trust_1to5": 2
+  },
+  {
+    "iid": "R108",
+    "role": "non_car",
+    "community": "chengdu",
+    "top_concern": "safety",
+    "satisfaction_1to5": 3,
+    "conflict_freq": "rarely",
+    "willing_to_negotiate": false,
+    "governance_trust_1to5": 5
+  },
+  {
+    "iid": "R111",
+    "role": "non_car",
+    "community": "chengdu",
+    "top_concern": "cost",
+    "satisfaction_1to5": 4,
+    "conflict_freq": "monthly",
+    "willing_to_negotiate": true,
+    "governance_trust_1to5": 2
+  },
+  {
+    "iid": "R113",
+    "role": "young_family",
+    "community": "chengdu",
+    "top_concern": "parking",
+    "satisfaction_1to5": 5,
+    "conflict_freq": "weekly",
+    "willing_to_negotiate": true,
+    "governance_trust_1to5": 3
+  },
+  {
+    "iid": "R115",
+    "role": "elderly",
+    "community": "chengdu",
+    "top_concern": "green",
+    "satisfaction_1to5": 4,
+    "conflict_freq": "monthly",
+    "willing_to_negotiate": false,
+    "governance_trust_1to5": 4
+  },
+  {
+    "iid": "R120",
+    "role": "commuter",
+    "community": "chengdu",
+    "top_concern": "parking",
+    "satisfaction_1to5": 2,
+    "conflict_freq": "monthly",
+    "willing_to_negotiate": false,
+    "governance_trust_1to5": 4
+  },
+  {
+    "iid": "PM01",
+    "role": "property_manager",
+    "community": "chengdu",
+    "top_challenge": "regulation_enforcement",
+    "avg_complaints_per_week": 30
+  },
+  {
+    "iid": "PM04",
+    "role": "property_manager",
+    "community": "chengdu",
+    "top_challenge": "fee_collection",
+    "avg_complaints_per_week": 30
+  },
+  {
+    "iid": "PM06",
+    "role": "property_manager",
+    "community": "chengdu",
+    "top_challenge": "complaint_volume",
+    "avg_complaints_per_week": 8
+  },
+  {
+    "iid": "PM11",
+    "role": "property_manager",
+    "community": "chengdu",
+    "top_challenge": "regulation_enforcement",
+    "avg_complaints_per_week": 36
+  },
+  {
+    "iid": "PM15",
+    "role": "property_manager",
+    "community": "chengdu",
+    "top_challenge": "fee_collection",
+    "avg_complaints_per_week": 19
+  },
+  {
+    "iid": "NC06",
+    "role": "committee_official",
+    "community": "chengdu",
+    "mediation_success_rate": 0.79
+  }
+]
